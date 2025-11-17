@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  # WebSocket signaling server
+  signaling-server:
+    build: .
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - signaling-network
+
+networks:
+  signaling-network:
+    driver: bridge

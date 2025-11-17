@@ -1,0 +1,19 @@
+{
+  "name": "chitchat-signaling-server",
+  "version": "1.0.0",
+  "description": "WebSocket signaling server for ChitChat application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
